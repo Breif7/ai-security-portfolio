@@ -12,6 +12,7 @@ Build a small SOC lab at home: collect logs in a SIEM, simulate attacks, and wri
 - Endpoints: Windows and Linux VMs with Sysmon / auditd
 - Attack simulation: Atomic Red Team, Caldera, or manual techniques from a Kali VM
 - Mapping: MITRE ATT&CK
+- Local AWS emulation: [LocalStack](localstack/), for practicing AWS API calls and log collection without a real account
 
 ## Deliverables
 

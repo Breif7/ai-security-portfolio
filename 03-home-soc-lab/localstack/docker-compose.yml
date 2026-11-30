@@ -1,0 +1,15 @@
+# Local AWS emulation for the SOC lab.
+# Based on the official example: https://docs.localstack.cloud/getting-started/installation/
+services:
+  localstack:
+    container_name: localstack-main
+    image: localstack/localstack:latest
+    ports:
+      # Bound to 127.0.0.1 only, so the emulated AWS endpoint is not reachable from the network.
+      - "127.0.0.1:4566:4566"
+    environment:
+      # Required since March 2026; read from .env (gitignored). Compose refuses to start if unset.
+      - LOCALSTACK_AUTH_TOKEN=${LOCALSTACK_AUTH_TOKEN:?Set LOCALSTACK_AUTH_TOKEN in .env}
+      - DEBUG=${DEBUG:-0}
+    volumes:
+      - "./volume:/var/lib/localstack"
