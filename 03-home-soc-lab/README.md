@@ -9,7 +9,7 @@ Build a small SOC lab at home: collect logs in a SIEM, simulate attacks, and wri
 ## Tools
 
 - SIEM: Wazuh or Elastic Security
-- Endpoints: Windows and Linux VMs with Sysmon / auditd
+- Endpoints: Windows and Linux VMs with Sysmon / auditd, set up as in the [VM lab guide](vm-lab/)
 - Attack simulation: Atomic Red Team, Caldera, or manual techniques from a Kali VM
 - Mapping: MITRE ATT&CK
 - Local AWS emulation: [LocalStack](localstack/), for practicing AWS API calls and log collection without a real account
