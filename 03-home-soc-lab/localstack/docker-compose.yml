@@ -3,7 +3,8 @@
 services:
   localstack:
     container_name: localstack-main
-    image: localstack/localstack:latest
+    # Pinned so lab results stay reproducible; bump deliberately after checking the release notes.
+    image: localstack/localstack:2026.11.1
     ports:
       # Bound to 127.0.0.1 only, so the emulated AWS endpoint is not reachable from the network.
       - "127.0.0.1:4566:4566"

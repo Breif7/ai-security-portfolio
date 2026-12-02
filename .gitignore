@@ -28,6 +28,9 @@ htmlcov/
 # Datasets and model artifacts (too large / licensed; download instead)
 data/
 datasets/
+# Small test fixtures (sample logs, labeled examples) must stay in git
+!**/tests/data/
+!**/tests/data/**
 *.pcap
 *.pcapng
 *.csv.gz

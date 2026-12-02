@@ -52,4 +52,4 @@ For realistic cloud attack and detection practice, use a separate sandbox AWS ac
 ## Notes
 
 - The GitHub repository `localstack/localstack` was archived in March 2026. Current instructions are on https://docs.localstack.cloud.
-- Image tags use calendar versions (for example `2026.08.0`). Pin one in `docker-compose.yml` once you have confirmed it on Docker Hub.
+- Image tags use calendar versions. `docker-compose.yml` pins `2026.11.1` (released 2026-11-27). To upgrade, check the release notes, change the tag, and run `docker compose pull`.
