@@ -13,15 +13,15 @@ Technical Support Analyst moving into AI security. I am completing a Master's de
 
 ## Projects
 
-**10 core projects** are the commitment through November 2028 (about 6 hours a week). Each one ships with a README, tests or a reproducible run, one measured result against a baseline, and a short case study. Everything else is a **backlog** of ideas, picked up only if a core project finishes early. Projects without a link have not started yet; their folder is created when work begins.
+**10 core projects** are the commitment through November 2028 (about 8 hours a week). Each one ships with a README, tests or a reproducible run, one measured result against a baseline, and a short case study. Everything else is a **backlog** of ideas, picked up only if a core project finishes early. Projects without a link have not started yet; their folder is created when work begins.
 
 ### Core (committed)
 | # | Project | Track | Quarter | Status |
 |---|---------|-------|---------|--------|
 | 36 | Bilingual portfolio website (minimal) | Community | Q1 | Planned |
-| 06 | [Master's thesis (TFM)](thesis/) on AI security | AI / LLM security | Q1–Q2 2027 | Planned |
+| 06 | [Master's thesis (TFM)](thesis/) on AI security | AI / LLM security | Q1–Q3 2027 (final in July) | Planned |
 | 02 | [LLM red-team harness](02-llm-red-team-harness/) (OWASP LLM Top 10 + MITRE ATLAS, runs in CI) | AI / LLM security | Q2 | Planned |
-| 01 | [ML intrusion detection](01-ml-intrusion-detection/) (cross-dataset evaluation) | SOC / detection | Q3 | Planned |
+| 01 | [ML intrusion detection](01-ml-intrusion-detection/) (cross-dataset evaluation) | SOC / detection | Q4 | Planned |
 | 03 | [Home SOC lab](03-home-soc-lab/) (SIEM, Sysmon, Atomic Red Team, ATT&CK) | SOC / detection | Q4 | Planned |
 | 14 | Detection-as-code: Sigma rules with CI tests and auto-deploy | SOC / detection | Q5 | Planned |
 | 07 | Vulnerable RAG lab: indirect prompt injection and data leakage, then fixes | AI / LLM security | Q6 | Planned |
