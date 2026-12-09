@@ -20,7 +20,7 @@ Technical Support Analyst moving into AI security. I am completing a Master's de
 |---|---------|-------|---------|--------|
 | 36 | Bilingual portfolio website (minimal) | Community | Q1 | Planned |
 | 06 | [Master's thesis (TFM)](thesis/) on AI security | AI / LLM security | Q1–Q3 2027 (final in July) | Planned |
-| 02 | [LLM red-team harness](02-llm-red-team-harness/) (OWASP LLM Top 10 + MITRE ATLAS, runs in CI) | AI / LLM security | Q2 | Planned |
+| 02 | [LLM red-team harness](02-llm-red-team-harness/) (OWASP LLM Top 10 + MITRE ATLAS, runs in CI) | AI / LLM security | Q2 | **Done (v1, Dec 2026)**: ASR 68% → 21% on a local 4B model |
 | 01 | [ML intrusion detection](01-ml-intrusion-detection/) (cross-dataset evaluation) | SOC / detection | Q4 | Planned |
 | 03 | [Home SOC lab](03-home-soc-lab/) (SIEM, Sysmon, Atomic Red Team, ATT&CK) | SOC / detection | Q4 | Planned |
 | 14 | Detection-as-code: Sigma rules with CI tests and auto-deploy | SOC / detection | Q5 | Planned |
